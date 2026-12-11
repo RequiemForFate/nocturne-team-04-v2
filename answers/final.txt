@@ -1,0 +1,4 @@
+LAUNCH
+Fuel route: moon slingshot
+Shield level: seven
+Destination: Home-by-way-of-the-Moon
